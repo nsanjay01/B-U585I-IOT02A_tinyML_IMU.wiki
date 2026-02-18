@@ -26,19 +26,19 @@ Key Definitions
 We use file(GLOB_RECURSE) to find all LiteRT sources, but we manually exclude the default "generic" files to favor our STM32-optimized implementations:
 CMake
 
-`list(REMOVE_ITEM TFLM_SOURCES`
+    `list(REMOVE_ITEM TFLM_SOURCES`
     `".../debug_log.cc"  # We use our UART implementation`
     `".../micro_time.cc" # We use HAL_GetTick()`
     `".../system_setup.cc"`
-`)`
+    `)`
 
 ### 3. Directory Structure
 
 To maintain a clean build, the project follows this organization:
-`Folder	                           Description`
-`Core/Src	                   Contains the "Hardware Bridge" files (debug_log, micro_time) and the AI entry point.`
-`Middlewares/LiteRT	           The core AI engine, including tensorflow, third_party, and signal processing folders.`
-`Drivers/b-u585i-iot02a-bsp	   ST's drivers for board sensors (Accelerometer, Gyroscope`
+    Folder	                           Description
+    Core/Src	                   Contains the "Hardware Bridge" files (debug_log, micro_time) and the AI entry point.
+    Middlewares/LiteRT	           The core AI engine, including tensorflow, third_party, and signal processing folders.
+    Drivers/b-u585i-iot02a-bsp	   ST's drivers for board sensors (Accelerometer, Gyroscope
 
 ### 4. Hardware Integration: The IMU
 
