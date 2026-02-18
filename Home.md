@@ -53,6 +53,7 @@ Data Flow Pipeline:
    3. **Inference**: The LiteRT interpreter processes the data through the neural network.
 
    4. **Action**: Results are logged via MicroPrintf or used to trigger onboard LEDs.
+
  Here is the link for stm32 BSP - https://www.st.com/resource/en/user_manual/um2298-stm32cube-bsp-drivers-development-guidelines-stmicroelectronics.pdf
 
 ### 5. Build Instructions
